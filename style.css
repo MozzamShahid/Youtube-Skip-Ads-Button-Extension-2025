@@ -1,0 +1,7 @@
+.main-body{
+    height: 250px;
+    width: 250px;
+    background-color: aliceblue;
+    border-radius: 50px;
+    border-style: 1px solid black;
+}
